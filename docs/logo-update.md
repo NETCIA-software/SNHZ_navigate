@@ -1,5 +1,14 @@
 # 门户 Logo 更新
 
+## 2026-11-23：神农慧种品牌 Logo
+
+- 页眉改用 `assets/shennong-huizhong-logo.png`，原图为 600 × 600 PNG。
+- 图片已包含“神农慧种”文字，因此移除页眉中重复的独立品牌文案。
+- 原机器人 Logo 素材 `brand-robot-original.gif`、`brand-robot-still.png`、`brand-robot-ring.png` 均保留，便于后续恢复或复用。
+- 桌面显示尺寸为 96 × 96，手机显示尺寸为 72 × 72。
+
+## 2026-10-20：机器人 Logo
+
 - 原始页面：https://smart.hongyantu.com/guidePage
 - 机器人：https://smart.hongyantu.com/assets/img1.eaaec847.gif
 - 圆形背景：https://smart.hongyantu.com/assets/img31.c11b53bf.png
