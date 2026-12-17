@@ -8,20 +8,22 @@
       content="神农慧种系列智能体：连接作物种植、农田运营、田间感知、表型分析与智能育种。"
     />
     <title>神农慧种 · 农业智能体平台</title>
-    <link rel="stylesheet" href="../css/style.css?v=20261020-navigation-3" />
+    <link rel="stylesheet" href="../css/style.css?v=20261205-logo-size-1" />
     <script defer src="../js/portal.js?v=20261020-research-1"></script>
   </head>
   <body>
     <a class="skip" href="#agents">跳至智能体中心</a>
     <header class="topbar">
       <div class="topbar-inner">
-        <a class="brand" href="index.html"
-          ><span class="brand-mark" aria-hidden="true"><picture>
-            <source srcset="../assets/brand-robot-original.gif" media="(prefers-reduced-motion: no-preference)" />
-            <img src="../assets/brand-robot-still.png" alt="" width="64" height="64" />
-          </picture></span
-          ><span>神农慧种<small>农业智能体平台</small></span></a
-        >
+        <a class="brand" href="index.html" aria-label="神农慧种首页">
+          <img
+            class="brand-logo"
+            src="../assets/shennong-huizhong-logo.png"
+            alt="神农慧种"
+            width="600"
+            height="600"
+          />
+        </a>
         <button
           class="nav-toggle"
           type="button"
@@ -214,6 +216,33 @@
           </article>
           <article class="agent-card" data-category="production">
             <div class="card-art cultivation">
+              <span>蔬菜生产</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>慧种菜</h3>
+                <span class="badge">专业咨询</span>
+              </div>
+              <p class="subtitle">蔬菜生产智能体</p>
+              <p class="description">
+                面向蔬菜种植与日常管理，提供品种、病虫害和水肥管理咨询。
+              </p>
+              <div class="tags">
+                <span>蔬菜种植</span><span>病虫害咨询</span><span>水肥管理</span>
+              </div>
+              <a
+                class="primary agent-link"
+                data-agent="vegetables"
+                href="https://hzc.njau.edu.cn/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >进入慧种菜 <span aria-hidden="true">↗</span
+                ><span class="sr-only">（新窗口）</span></a
+              >
+            </div>
+          </article>
+          <article class="agent-card" data-category="production">
+            <div class="card-art cultivation">
               <span>种植管理</span>
             </div>
             <div class="card-body">
@@ -284,6 +313,27 @@
             </div>
           </article>
           <article class="agent-card" data-category="research">
+            <div class="card-art prediction">
+              <span>农情预测</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>慧预测</h3>
+                <span class="badge">科研平台</span>
+              </div>
+              <p class="subtitle">作物生产预测智能体</p>
+              <p class="description">
+                融合气象、遥感与田间数据，研判作物生长和产量趋势，为生产决策提供预测参考。
+              </p>
+              <div class="tags">
+                <span>生长预测</span><span>产量预测</span><span>风险预警</span>
+              </div>
+              <span class="primary coming-soon" aria-disabled="true"
+                >慧预测即将开放 <span aria-hidden="true">·</span></span
+              >
+            </div>
+          </article>
+          <article class="agent-card" data-category="research">
             <div class="card-art phenotyping">
               <span>表型分析</span>
             </div>
@@ -327,7 +377,7 @@
           </article>
         </div>
         <p id="results" class="result-count" role="status" aria-live="polite">
-          共 7 个智能体
+          共 9 个智能体
         </p>
         <div id="empty" hidden class="empty">
           未找到匹配的智能体，请尝试“水稻”“麦田”“表型”或清空筛选。<button

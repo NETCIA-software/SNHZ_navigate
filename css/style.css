@@ -65,37 +65,13 @@ input:focus-visible {
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
-  font-size: 23px;
-  font-weight: 700;
-  letter-spacing: 2px;
   flex: 0 0 auto;
 }
-.brand-mark {
-  display: grid;
-  place-items: center;
+.brand-logo {
+  display: block;
   width: 64px;
   height: 64px;
-  flex: 0 0 auto;
-  background: url('../assets/brand-robot-ring.png') center / contain no-repeat;
-}
-.brand-mark picture {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-.brand-mark img {
-  display: block;
-  width: 100%;
-  height: 100%;
   object-fit: contain;
-}
-.brand small {
-  display: block;
-  font-size: 10px;
-  letter-spacing: 3px;
-  font-weight: 400;
-  color: #b9c9d7;
 }
 .primary-navigation {
   position: absolute;
@@ -567,6 +543,7 @@ h2 {
 .cultivation,
 .operations,
 .monitoring,
+.prediction,
 .phenotyping,
 .breeding {
   color: #fff;
@@ -599,6 +576,12 @@ h2 {
   background-image:
     linear-gradient(0deg, #12382bba, #12382b08 85%),
     url('../assets/sensing-field.webp');
+}
+.prediction {
+  background-image:
+    linear-gradient(0deg, #173957c7, #17395712 85%),
+    url('../assets/prediction-field.webp');
+  background-position: center 58%;
 }
 .phenotyping {
   background-image:
@@ -943,15 +926,9 @@ footer {
   .topbar-inner {
     padding: 10px 20px;
   }
-  .brand {
-    font-size: 19px;
-  }
-  .brand-mark {
+  .brand-logo {
     width: 48px;
     height: 48px;
-  }
-  .brand small {
-    font-size: 9px;
   }
   .hero {
     min-height: 350px;
